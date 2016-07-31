@@ -1,3 +1,6 @@
+# Click here to  [Download](https://raw.githubusercontent.com/LinuxTerminali/MovieDB/master/com.terminali.moviedb.apk)
+
+
 
 Entertainment Database is your Movie and TV show companion  in which user can search,read share and watch trailers of their favourite movie or TV Show. Entertainment Database has easy to use interface with precompiled lists like Top-rated movie and Top-rated TV show.  These lists are compiled on the basis of user votes on https://www.themoviedb.org, a large open source movie and TV show database.If you like to watch a specific genre of movie or TV show, we have a large collection of movies in several languages to look for in your favourite genre. And if you're a movie buff and like to see a movie released this week or you want to know which movie going to hit theatres in the upcoming week there is regularly updated a list in this app. Entertainment database also provides the lists of TV shows by genre and on Air TV shows.
 An easy way to share movie or TV show info with your friends on Whatsapp, Facebook or Google plus .
@@ -5,7 +8,7 @@ Watch  trailers and  other related videos of your favourite TV show or movie.
 
 
 App is in Beta phase so submit your feedback here
-https://goo.gl/forms/RoO4EDiqd9zSqaWG3
+https://goo.gl/forms/0Y8upaaayIbYoKdz1
 
 
 
