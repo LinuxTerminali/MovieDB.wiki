@@ -5,6 +5,7 @@ Watch  trailers and  other related videos of your favourite TV show or movie.
 
 
 App is in Beta phase so submit your feedback here
+https://goo.gl/forms/RoO4EDiqd9zSqaWG3
 
 
 
