@@ -28,6 +28,7 @@ There are many planned updates like.
 * Search for TV show
 * Watch all the videos available on the internet related to your favourite TV show or movie.
 *Making your watchlist and adding your favourite movie
+*Book library
 
 
 • Search your favourite movie on the go!
